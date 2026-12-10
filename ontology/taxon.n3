@@ -1,0 +1,30 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/alisterus-scapularis> a eco:PsittacineSpecimen ;
+    dct:title "Alisterus scapularis (Australian King-Parrot)" ;
+    dwc:scientificName "Alisterus scapularis" ;
+    dwc:vernacularName "Australian king-parrot" ;
+    dwc:order "Psittaciformes" ;
+    dwc:family "Psittacidae" ;
+    eco:bodyPlan "psittacine" ;
+    eco:bodyLengthM "0.43"^^xsd:decimal ;
+    eco:wingspanM "0.55"^^xsd:decimal ;
+    eco:adultMassKg "0.22"^^xsd:decimal ;
+    eco:groundContact "zygodactyl_toe_y_0" ;
+    eco:nonViolent true ;
+    eco:crestStyle "cap" ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/alisterus-scapularis#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/alisterus-scapularis#socket_beak> ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/alisterus-scapularis#twin-family> .
+
+<https://ecopunk.org/entity/taxa/alisterus-scapularis#twin-family> a twin:TwinFamilyManifest ;
+    twin:primaryPhenotype "male" ;
+    twin:dimorphic true ;
+    twin:sexMorph <https://ecopunk.org/entity/taxa/alisterus-scapularis#sex-male> , <https://ecopunk.org/entity/taxa/alisterus-scapularis#sex-female> .
+
+<https://ecopunk.org/entity/taxa/alisterus-scapularis#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Scarlet head and underparts, green back and wings, blue tail, red bill." .
+<https://ecopunk.org/entity/taxa/alisterus-scapularis#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Green head and breast, red belly, and a dark bill." .

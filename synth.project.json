@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "alisterus-scapularis",
+  "domain": "biosphere",
+  "work_packet": "TW-19",
+  "entity_iri": "https://ecopunk.org/entity/taxa/alisterus-scapularis",
+  "entry_source": "source/alisterus-scapularis.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
