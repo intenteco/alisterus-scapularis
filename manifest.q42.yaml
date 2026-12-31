@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/alisterus-scapularis"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/alisterus-scapularis"
 "@type": "HypermediaAssetManifest"
 name: "alisterus-scapularis"
 slug: "alisterus-scapularis"
@@ -45,3 +45,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:0f9e7cd8595211f45537a4fc1038cae205ed46cee96fbee4442d1ec6da2e192a"
   pre_upgrade_sha256: "0f9e7cd8595211f45537a4fc1038cae205ed46cee96fbee4442d1ec6da2e192a"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0381, 0.0, -0.267]
+  aabb_max_m: [0.0381, 0.2506, 0.1978]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

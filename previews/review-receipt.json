@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 232576,
-    "path": "\\\\?\\C:\\github\\eco-intent\\alisterus-scapularis\\dist\\alisterus-scapularis.10d",
+    "path": "\\/?/<workspace>/eco-intent/alisterus-scapularis/dist/alisterus-scapularis.10d",
     "sha256": "bd6533b3c11adbb01795abf492d37f36525c82eb91c264ad75e04bddfc14db16"
   },
   "textures": {
