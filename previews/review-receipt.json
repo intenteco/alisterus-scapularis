@@ -2,22 +2,22 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      0.038062963634729385,
-      0.2505899965763092,
-      0.19783000648021698
+      0.9948549866676331,
+      0.468997985124588,
+      0.290120005607605
     ],
     "bounds_min": [
-      -0.038062963634729385,
-      0.0,
-      -0.2669900059700012
+      -1.0004750490188599,
+      -0.4782800078392029,
+      -0.28521499037742615
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 0.7528496384620667,
+    "camera_distance": 3.220771551132202,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      0.0,
-      0.1252949982881546,
-      -0.03457999974489212
+      -0.0028100311756134033,
+      -0.004641011357307434,
+      0.0024525076150894165
     ],
     "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
@@ -43,8 +43,8 @@
       ]
     },
     "materials": "canonical-MAT1",
-    "normals": "authored",
-    "requested_camera_distance": 0.7528496384620667,
+    "normals": "absent-renderer-derived",
+    "requested_camera_distance": 3.220771551132202,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,71 +52,73 @@
     "shadows_available": true,
     "tangents": "authored",
     "texture_coordinates": "authored-UV01",
-    "triangle_count": 15024,
-    "vertex_count": 7594,
+    "triangle_count": 40000,
+    "vertex_count": 24979,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 2176000,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\alisterus-scapularis\\cubic_exhibit\\export\\alisterus-scapularis-pbr.10d",
-    "sha256": "e62a9421d0dd91fd2f1c11e6cc2db61f547af416419bea8c77601180c81302c1"
+    "bytes": 1426304,
+    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_alisterus-scapularis_ru95j7ut\\alisterus-scapularis-pbr.10d",
+    "sha256": "ce970630d1c8b11c1ac24076788150b3a0ea95b4fbad16ca49ef119cf853efd7"
   },
   "textures": {
+    "asset_key": "outputs/alisterus-scapularis-pbr.10d",
     "auto_discovered": false,
-    "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_alisterus-scapularis_ru95j7ut\\stage\\alisterus-scapularis.hmc",
+    "hmc_sha256": "7285d2ca917b34c1645e4a67887be20c3630887b97ac18f6fac7406db4a5f952",
+    "requested": 2,
+    "resident": 2
   },
   "views": [
     {
-      "bytes": 4770745,
-      "camera_distance_applied": 0.7528496384620667,
-      "camera_distance_requested": 0.7528496384620667,
+      "bytes": 4822923,
+      "camera_distance_applied": 3.220771551132202,
+      "camera_distance_requested": 3.220771551132202,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        0.0,
-        0.1252949982881546,
-        -0.03457999974489212
+        -0.0028100311756134033,
+        -0.004641011357307434,
+        0.0024525076150894165
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "393a3c3ea75fd86c421ba25db4dfaf964de699adf4801a6f1b54f265274151e6",
+      "sha256": "bfb8a607848acad1ada01cd011fc63e9e4ec8e98a7d6ad9907bea9ff782df467",
       "width": 2048
     },
     {
-      "bytes": 4751376,
-      "camera_distance_applied": 0.7528496384620667,
-      "camera_distance_requested": 0.7528496384620667,
+      "bytes": 4757089,
+      "camera_distance_applied": 3.220771551132202,
+      "camera_distance_requested": 3.220771551132202,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.0,
-        0.1252949982881546,
-        -0.03457999974489212
+        -0.0028100311756134033,
+        -0.004641011357307434,
+        0.0024525076150894165
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "3c200b20b1ccb709efb6af300e36b80cd8c70753687d34a0df9803bf34863c22",
+      "sha256": "dd7655d1b0be25bff6214fd6988a3eb16afc383b023f47c8e11d9e7a622910cc",
       "width": 2048
     },
     {
-      "bytes": 4731339,
-      "camera_distance_applied": 0.7528496384620667,
-      "camera_distance_requested": 0.7528496384620667,
+      "bytes": 4790014,
+      "camera_distance_applied": 3.220771551132202,
+      "camera_distance_requested": 3.220771551132202,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.0,
-        0.1252949982881546,
-        -0.03457999974489212
+        -0.0028100311756134033,
+        -0.004641011357307434,
+        0.0024525076150894165
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "356c84a0f89b1fd058f0a9540b2fb220211c63172a148ca3abf66bf132f1ae48",
+      "sha256": "5ad213abc12a1b21d9ffc4819f35e88f762be4e4760226b742ab7e9b4201b565",
       "width": 2048
     }
   ]
